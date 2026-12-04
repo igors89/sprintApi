@@ -22,8 +22,8 @@ async function carregarAlunos() {
             tbody.innerHTML += `
                 <tr>
                     <td>${aluno.id}</td>
-                    <td>${aluno.titulo}</td>
-                    <td>${aluno.autor}</td>
+                    <td>${aluno.nome}</td>
+                    <td>${aluno.matricula}</td>
                     <td>
                         <button onclick="prepararEdicao(${aluno.id})">Editar</button>
                         <button onclick="removerAluno(${aluno.id})">Excluir</button>
@@ -37,7 +37,7 @@ async function carregarAlunos() {
     }
 }
 
-async function cadastrarLivro() {
+async function cadastrarAluno() {
     const token = document.getElementById('inputToken').value;
     const titulo = document.getElementById('livroTitulo').value;
     const Autor = document.getElementById('livroAutor').value;
