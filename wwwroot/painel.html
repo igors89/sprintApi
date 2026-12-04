@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Painel da Gestão Acadêmica</h1>
+    <h2>Cadastrar Novo Livro</h2>
+    <div>
+        <label for="inputToken">Auth JWT</label>
+        <input type="text" id="inputToken" placeholder="Seu token JWT vem aqui">
+        <br><br>
+        <button onclick="cadastrarLivro()">Cadastrar Livro</button>
+        <br><br>
+    </div>
+
+    <section>
+        <button onclick="carregarLivros()">Atualizar Livros</button><br><br>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Remover</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaCorpo">
+
+            </tbody>
+        </table>
+    </section>
+
+    <br><br>
+    <div>
+        <label for="livroId">ID: </label>
+        <input type="text" id="livroId">
+        <br>
+        <label for="livroTitulo">Título: </label>
+        <input type="text" id="livroTitulo">
+        <br>
+        <label for="livroAutor">Autor: </label>
+        <input type="text" id="livroAutor">
+        <br>
+        <label for="livroAno">Ano Publicação: </label>
+        <input type="text" id="livroAno">
+        <br>
+        <label for="livroCategoriaId">CategoriaId: </label>
+        <input type="text" id="livroCategoriaId">
+        <br><br>
+        <button onclick="editarLivro()">Editar</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
