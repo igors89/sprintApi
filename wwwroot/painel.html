@@ -7,17 +7,14 @@
 </head>
 <body>
     <h1>Painel da Gestão Acadêmica</h1>
-    <h2>Cadastrar Novo Livro</h2>
+    <h3>Cadastrar Novo Aluno</h3>
     <div>
-        <label for="inputToken">Auth JWT</label>
-        <input type="text" id="inputToken" placeholder="Seu token JWT vem aqui">
-        <br><br>
-        <button onclick="cadastrarLivro()">Cadastrar Livro</button>
+        <button onclick="cadastrarAluno()">Cadastrar Aluno</button>
         <br><br>
     </div>
 
     <section>
-        <button onclick="carregarLivros()">Atualizar Livros</button><br><br>
+        <button onclick="carregarAlunos()">Atualizar Alunos</button><br><br>
 
         <table border="1">
             <thead>
@@ -36,20 +33,28 @@
 
     <br><br>
     <div>
-        <label for="livroId">ID: </label>
-        <input type="text" id="livroId">
+        <label for="alunoId">ID: </label>
+        <input type="text" id="alunoId">
         <br>
-        <label for="livroTitulo">Título: </label>
-        <input type="text" id="livroTitulo">
+        <label for="alunoNome">Nome: </label>
+        <input type="text" id="alunoNome">
         <br>
-        <label for="livroAutor">Autor: </label>
+        <label for="livroAutor">Matrícula: </label>
         <input type="text" id="livroAutor">
         <br>
-        <label for="livroAno">Ano Publicação: </label>
-        <input type="text" id="livroAno">
+        <label for="notaUm">Nota 1ª Unidade: </label>
+        <input type="text" id="notaUm">
         <br>
-        <label for="livroCategoriaId">CategoriaId: </label>
-        <input type="text" id="livroCategoriaId">
+        <label for="notaDois">Nota 2ª Unidade: </label>
+        <input type="text" id="notaDois">
+        <br>
+        <label for="notaTrês">Nota 3ª Unidade: </label>
+        <input type="text" id="notaTrês">
+        <br>
+        <br><br>
+        <label for="nomeMedia">Nome do aluno: </label>
+        <input type="text" id="nomeMedia">
+        <button onclick="calcularMedia()">Calcular Média</button>
         <br><br>
         <button onclick="editarLivro()">Editar</button>
     </div>

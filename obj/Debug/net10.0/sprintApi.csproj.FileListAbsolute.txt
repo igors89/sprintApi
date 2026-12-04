@@ -132,3 +132,5 @@
 /home/igors89/esp/csharp/aulacsharp/sprintApi/bin/Debug/net10.0/sprintApi.staticwebassets.runtime.json
 /home/igors89/esp/csharp/aulacsharp/sprintApi/obj/Debug/net10.0/compressed/hus77qa9x9-{0}-v0d3tzkig8-v0d3tzkig8.gz
 /home/igors89/esp/csharp/aulacsharp/sprintApi/obj/Debug/net10.0/compressed/30saiuzaco-{0}-t1ordy9l3l-t1ordy9l3l.gz
+/home/igors89/esp/csharp/aulacsharp/sprintApi/obj/Debug/net10.0/compressed/wjxy61i1s3-{0}-z0gglmcr03-z0gglmcr03.gz
+/home/igors89/esp/csharp/aulacsharp/sprintApi/obj/Debug/net10.0/compressed/o7o33hcx7q-{0}-aoxt7ctph4-aoxt7ctph4.gz

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sprintApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f91098d782287a54fa2a824fa14bf5afba3c78b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13c082f86716dff2e51be40e04c5176a82d83587")]
 [assembly: System.Reflection.AssemblyProductAttribute("sprintApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sprintApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
